@@ -191,7 +191,7 @@ Think of it as the **control panel** for your Quarto document - it's where you t
 
 Copy and paste this content into your `index.qmd` file:
 
-````markdown
+````
 ---
 title: "My Data Visualization Portfolio"
 format: 
@@ -214,7 +214,7 @@ This portfolio demonstrates how Quarto can seamlessly integrate Python code and 
 
 Let's create a simple line chart showing some sample data:
 
-```{python}
+```{{python}}
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -237,7 +237,7 @@ plt.show()
 
 Here's a bar chart showing some sample data:
 
-```{python}
+```{{python}}
 # Sample data for bar chart
 categories = ['A', 'B', 'C', 'D', 'E']
 values = [23, 45, 56, 78, 32]
@@ -260,6 +260,7 @@ plt.show()
 ## Conclusion
 
 This demonstrates how Quarto can seamlessly integrate Python code and visualizations into professional documents that can be hosted publicly on GitHub Pages!
+
 ````
 
 3. **💾 Save the file:** Press `Ctrl+S` to save your new `index.qmd` file
