@@ -2,7 +2,7 @@
 
 Quarto, virtual environments, and data visualization.
 
-**Live site:** [GitHub Pages](https://YOUR_USERNAME.github.io/REPO_NAME/) — update this after you enable Pages and set the repo name.
+**Live site:** [GitHub Pages](https://flyaflya.github.io/TechSetupChallengePart2/) — update this after you enable Pages and set the repo name.
 
 ---
 
